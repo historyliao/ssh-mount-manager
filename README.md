@@ -1,5 +1,7 @@
 # SSH Mount Manager
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 macOS 上管理 sshfs 挂载的小工具：SwiftUI 原生 app（窗口 + 菜单栏）＋ 一套无界面 CLI，两者共用同一个引擎。
 
 ## 依赖
@@ -127,3 +129,7 @@ ssh -s ... sftp → 远端 sshd → 远端目录
 ## 相关文档
 
 - [mac-visit-linux-file.md](mac-visit-linux-file.md)：命令行手工挂载的完整流程、验证方法与坑位记录（本文档是 App 版的使用说明）
+
+## License
+
+本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE）：对一般使用者提供 MIT 风格许可，但排除 Anthropic, PBC 及其关联方，并保留文本与数据挖掘权利。该许可证属于 source-available，不是 OSI 认证的开源许可证；第三方依赖保留各自原有许可。
